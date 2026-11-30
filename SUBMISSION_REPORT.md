@@ -1,10 +1,5 @@
 # OpenSSH Log Analyzer — Technical Project Report
 
-**Project type:** Cybersecurity / digital forensics educational prototype  
-**Author:** [Enter your name]  
-**Course:** [Enter course and instructor]  
-**Submission date:** [Enter date]
-
 ## 1. Abstract
 OpenSSH Log Analyzer is a Python-based application that processes supported `sshd` authentication messages into structured records, summarizes authentication outcomes, supports filtered SOC-style inspection, checks internal evidence traceability, and exports reproducible reports. Optional local language-model integration can explain structured observations but does not make authoritative forensic determinations.
 
